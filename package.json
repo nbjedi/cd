@@ -1,0 +1,18 @@
+{
+  "name": "caoliao-e2e",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "E2E stability & availability monitoring for cli.im (草料二维码) main pages, built on Playwright.",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "monitor": "node scripts/monitor.mjs",
+    "monitor:once": "ITERATIONS=1 node scripts/monitor.mjs",
+    "monitor:soak": "ITERATIONS=200 INTERVAL_MS=10000 node scripts/monitor.mjs",
+    "report": "playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.56.0"
+  }
+}
