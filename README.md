@@ -35,6 +35,9 @@ npm run monitor:soak
 | **循环监测**（核心） | `npm run monitor` | 反复探测，量化可用率 uptime% / p50 / p95 / 失败分类。回答「主页到底多稳」。 |
 | **断言测试** | `npm test` | 单次通过/失败判定，适合接 CI、每个 PR 卡点。绿=能开，红=打不开。 |
 
+> 📚 想搞懂**单元测试 / 集成测试 / E2E** 的区别？看 [`docs/integration-testing-101.md`](docs/integration-testing-101.md)，
+> 配一个可跑的入门案例（`npm run example`），亲手复现「同一个 bug 单元测试全绿、只有集成测试能抓到」。
+
 ---
 
 ## 配置

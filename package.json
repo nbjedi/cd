@@ -10,7 +10,10 @@
     "monitor": "node scripts/monitor.mjs",
     "monitor:once": "ITERATIONS=1 node scripts/monitor.mjs",
     "monitor:soak": "ITERATIONS=200 INTERVAL_MS=10000 node scripts/monitor.mjs",
-    "report": "playwright show-report"
+    "report": "playwright show-report",
+    "example": "playwright test --config examples/integration-testing-101/playwright.config.ts",
+    "example:unit": "playwright test --config examples/integration-testing-101/playwright.config.ts pricing.unit",
+    "example:integration": "playwright test --config examples/integration-testing-101/playwright.config.ts order-api.integration"
   },
   "devDependencies": {
     "@playwright/test": "^1.56.0"
